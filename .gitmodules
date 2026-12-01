@@ -101,3 +101,6 @@
 [submodule "talks/talk-re02-l5-metrics-and-indices"]
 	path = talks/talk-re02-l5-metrics-and-indices
 	url = git@github.com:thies/talk-re02-l5-metrics-and-indices.git
+[submodule "maps/domesday-1910"]
+	path = maps/domesday-1910
+	url = https://github.com/thies/domesday-1910-viewer.git
