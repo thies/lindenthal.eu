@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0b1e"/>
+      <stop offset="1" stop-color="#05050f"/>
+    </linearGradient>
+    <radialGradient id="blobPurple" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blobCyan" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.40"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blobPink" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ec4899" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#ec4899" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="headline" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a78bfa"/>
+      <stop offset="0.5" stop-color="#f0abfc"/>
+      <stop offset="1" stop-color="#67e8f9"/>
+    </linearGradient>
+    <linearGradient id="stroke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="iconFill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <symbol id="sparkle" viewBox="-10 -10 20 20">
+      <path d="M0-10C1-3 3-1 10 0C3 1 1 3 0 10C-1 3-3 1-10 0C-3-1-1-3 0-10Z" fill="currentColor"/>
+    </symbol>
+  </defs>
+
+  <!-- background, grid, glow blobs -->
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#grid)"/>
+  <circle cx="1350" cy="120" r="420" fill="url(#blobPurple)"/>
+  <circle cx="180" cy="820" r="380" fill="url(#blobCyan)"/>
+  <circle cx="820" cy="520" r="300" fill="url(#blobPink)"/>
+
+  <!-- pill badge -->
+  <g transform="translate(100 90)">
+    <rect width="292" height="44" rx="22" fill="#ffffff" fill-opacity="0.06" stroke="url(#stroke)"/>
+    <use href="#sparkle" x="18" y="12" width="20" height="20" color="#f0abfc"/>
+    <text x="48" y="29" font-size="18" font-weight="600" fill="#e9d5ff" letter-spacing="0.5">THE FUTURE IS NOW</text>
+  </g>
+  <text x="1500" y="118" font-size="18" fill="#ffffff" fill-opacity="0.4" text-anchor="end" letter-spacing="2">03 / 47</text>
+
+  <!-- headline -->
+  <text x="100" y="230" font-size="76" font-weight="800" fill="#ffffff" letter-spacing="-2">Real Estate, Reimagined:</text>
+  <text x="100" y="320" font-size="76" font-weight="800" fill="url(#headline)" letter-spacing="-2" filter="url(#glow)">Unlocking AI-Driven Value</text>
+  <text x="100" y="380" font-size="26" fill="#ffffff" fill-opacity="0.65">It's not just a tool — it's a paradigm shift. Here's why it matters.</text>
+
+  <!-- three glass cards -->
+  <g font-size="22">
+    <!-- card 1 -->
+    <g transform="translate(100 440)">
+      <rect width="440" height="270" rx="24" fill="#ffffff" fill-opacity="0.05" stroke="url(#stroke)" stroke-width="1.5"/>
+      <rect x="36" y="36" width="64" height="64" rx="16" fill="url(#iconFill)"/>
+      <path d="M58 82 L68 58 L78 72 L86 52" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="36" y="148" font-size="30" font-weight="700" fill="#ffffff">🚀 Scale</text>
+      <text x="36" y="190" fill="#ffffff" fill-opacity="0.6">Seamlessly empower</text>
+      <text x="36" y="222" fill="#ffffff" fill-opacity="0.6">stakeholders at every level.</text>
+    </g>
+    <!-- card 2 -->
+    <g transform="translate(580 440)">
+      <rect width="440" height="270" rx="24" fill="#ffffff" fill-opacity="0.05" stroke="url(#stroke)" stroke-width="1.5"/>
+      <rect x="36" y="36" width="64" height="64" rx="16" fill="url(#iconFill)"/>
+      <circle cx="68" cy="68" r="14" fill="none" stroke="#fff" stroke-width="4"/>
+      <circle cx="68" cy="68" r="4" fill="#fff"/>
+      <text x="36" y="148" font-size="30" font-weight="700" fill="#ffffff">🧠 Intelligence</text>
+      <text x="36" y="190" fill="#ffffff" fill-opacity="0.6">Harness actionable insights</text>
+      <text x="36" y="222" fill="#ffffff" fill-opacity="0.6">across the entire ecosystem.</text>
+    </g>
+    <!-- card 3 -->
+    <g transform="translate(1060 440)">
+      <rect width="440" height="270" rx="24" fill="#ffffff" fill-opacity="0.05" stroke="url(#stroke)" stroke-width="1.5"/>
+      <rect x="36" y="36" width="64" height="64" rx="16" fill="url(#iconFill)"/>
+      <path d="M68 50 L84 57 V70 C84 79 76 85 68 88 C60 85 52 79 52 70 V57 Z" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round"/>
+      <text x="36" y="148" font-size="30" font-weight="700" fill="#ffffff">🔒 Trust</text>
+      <text x="36" y="190" fill="#ffffff" fill-opacity="0.6">Robust, scalable, and</text>
+      <text x="36" y="222" fill="#ffffff" fill-opacity="0.6">future-proof by design.</text>
+      <!-- floating stat chip -->
+      <g transform="translate(300 -28)">
+        <rect width="128" height="56" rx="28" fill="#0b0b1e" stroke="url(#iconFill)" stroke-width="2"/>
+        <text x="64" y="37" font-size="26" font-weight="800" fill="url(#headline)" text-anchor="middle">10×</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- key takeaway bar -->
+  <g transform="translate(100 755)">
+    <rect width="1400" height="72" rx="18" fill="#8b5cf6" fill-opacity="0.12" stroke="#a78bfa" stroke-opacity="0.4"/>
+    <rect width="6" height="72" rx="3" fill="url(#iconFill)"/>
+    <text x="36" y="45" font-size="24" fill="#ffffff"><tspan font-weight="700" fill="#c4b5fd">💡 Key Takeaway:</tspan> The question isn't <tspan font-style="italic">if</tspan> — it's <tspan font-style="italic">when</tspan>. Let's dive in.</text>
+  </g>
+
+  <!-- stray sparkles -->
+  <use href="#sparkle" x="1420" y="250" width="28" height="28" color="#67e8f9" opacity="0.8"/>
+  <use href="#sparkle" x="1470" y="300" width="14" height="14" color="#f0abfc" opacity="0.7"/>
+  <use href="#sparkle" x="1060" y="200" width="18" height="18" color="#a78bfa" opacity="0.6"/>
+</svg>
