@@ -1,10 +1,8 @@
 ---
 title: "The AI slide aesthetic (2026 keeps giving)"
 date: 2026-12-13
-published: false
 header:
   teaser: "/assets/images/teaser/2026-ai-slide-aesthetic.png"
-excerpt: ""
 ---
 
 One of the privileges of my job is to see many presentations of research projects by students and colleagues. That used to be fun, and still is. 
