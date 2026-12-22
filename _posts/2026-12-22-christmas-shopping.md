@@ -1,5 +1,5 @@
 ---
-title: "Stille Nacht... Christmas Shopping attempt."
+title: "Stille Nacht... Christmasshopping attempt"
 date: 2026-12-22
 header:
   teaser: "/assets/images/teaser/2026-christmas-shopping.jpg"
